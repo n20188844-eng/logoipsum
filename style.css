@@ -1,0 +1,264 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "DM+Sans", sans-serif;
+}
+
+.container {
+  max-width: 1069px;
+  width: 100%;
+  padding: 0 20px;
+  margin-inline: auto;
+}
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  margin: 30px 0;
+}
+nav {
+  display: flex;
+  gap: 49px;
+}
+nav li {
+  list-style: none;
+}
+nav a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: -0.47px;
+  color: #696871;
+  transition: 0.2s;
+  padding-bottom: 4px;
+}
+li:hover a {
+  color: #19191b;
+  border-bottom: 2px solid #5454d4;
+}
+
+.header button {
+  background-color: #ff7143;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 100%;
+  letter-spacing: -0.53px;
+  text-align: center;
+  width: 211;
+  height: 60;
+  top: 30px;
+  left: 1043px;
+  opacity: 1;
+  border: none;
+  padding: 19px 60px;
+  border-radius: 10px;
+}
+/* HEADER */
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+}
+.hero-text {
+  padding: 192px 0;
+}
+.hero-text h1 {
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 77px;
+  letter-spacing: -2.5px;
+  color: #19191b;
+}
+.hero-text p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.63px;
+  padding: 30px 0 50px 0;
+  color: #696871;
+}
+.hero-text button {
+  width: 211px;
+  height: 60px;
+  top: 401px;
+  opacity: 1;
+  border: none;
+  background-color: #5454d4;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 100%;
+  letter-spacing: -0.53px;
+  text-align: center;
+  color: #ffffff;
+}
+/* HERO */
+
+/* HERO2 */
+.hero2 .logo {
+  display: flex;
+  justify-content: space-between;
+}
+.hero2-ct {
+  display: flex;
+  justify-content: space-between;
+}
+.hero2-text {
+  padding: 284px 0 0 165px;
+}
+.hero2-text h3 {
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 57px;
+  letter-spacing: -1.56px;
+  color: #19191b;
+}
+.hero2-text p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.63px;
+  color: #696871;
+  padding: 30px 0;
+}
+.hero2-text a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 100%;
+  letter-spacing: -0.53px;
+  color: #5454d4;
+}
+.hero2 img {
+  padding: 159.75px 0 0 0;
+}
+/* HERO2 */
+
+/* HERO3 */
+.hero3 {
+  display: flex;
+  justify-content: space-between;
+}
+.hero3-img {
+  padding: 84px 0 138px 0;
+}
+.hero3-text {
+  padding: 179px 60px 238px 0;
+}
+.hero3-text h3 {
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 57px;
+  letter-spacing: -1.56px;
+  color: #19191b;
+}
+.hero3-text p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.63px;
+  color: #696871;
+  padding: 30px 0;
+}
+.hero3-text a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 100%;
+  letter-spacing: -0.53px;
+  color: #5454d4;
+}
+/* HERO3 */
+
+/* HERO4 */
+.stage {
+  display: flex;
+  justify-content: space-between;
+}
+.stage h2 {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 70px;
+  letter-spacing: -1.88px;
+}
+.stage button {
+  border: none;
+  width: 173px;
+  height: 50px;
+  top: 48px;
+  left: 765px;
+  opacity: 1;
+  margin: 48px 0 27px;
+  border-radius: 10px;
+  background-color: #5454d4;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -0.5px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+}
+.card {
+  width: 330px;
+  height: 441px;
+  opacity: 1px;
+  border-radius: 10px;
+  background-color: #f8f8f8;
+  margin: 98px 0 184px;
+}
+span {
+  font-size: 30px;
+}
+.card p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: -0.56px;
+  text-align: center;
+  color: #696871;
+  margin: 20px 0 20px;
+}
+.card h2 {
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 56px;
+  letter-spacing: -1.03px;
+  text-align: center;
+  color: #1d293f;
+}
+.card button {
+  width: 285px;
+  height: 60px;
+  opacity: 1;
+  border-radius: 10px;
+  border-width: 1px;
+  margin: 36px 25px 0;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 100%;
+  letter-spacing: -0.53px;
+  text-align: center;
+  border: none;
+  color: #5454d4;
+  background-color: #eae9f2;
+}
+.card:hover {
+  width: 386px;
+  height: 483px;
+  background-color: #FF7143;
+}
+/* HERO4 */
